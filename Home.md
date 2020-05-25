@@ -4,7 +4,7 @@ What is High Speed TCP?
 2) More aggressive than Standard TCP when cwnd is high.
 3) important question is when is cwnd is low and at what point it
 is going to differ with standard TCP.
-I if the size of cwnd is 38 segments then it is considered as low
+4) if the size of cwnd is 38 segments then it is considered as low
 cwnd and standard TCP is followed.
-I but if size of cwnd is more than 38 segments then HSTCP is
+5) but if size of cwnd is more than 38 segments then HSTCP is
 followed.
